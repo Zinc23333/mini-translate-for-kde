@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "YOUR_EMAIL",
+                "Name": "YOUR_NAME"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Lightweight translation tool for KDE Plasma - translate text from the system tray",
+        "Icon": "translate",
+        "Id": "mini-translate",
+        "License": "GPL-3.0-or-later",
+        "Name": "Mini Translate",
+        "Version": "1.0.0",
+        "Website": "https://github.com/YOUR_USERNAME/mini-translate"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

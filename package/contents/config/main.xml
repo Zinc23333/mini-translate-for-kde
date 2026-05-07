@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name="" />
+    <group name="General">
+        <entry name="sourceIndex" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="targetIndex" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="currentSourceIndex" type="Int">
+            <default>0</default>
+        </entry>
+        <entry name="autoTranslateOnEnter" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="autoTranslateOnPaste" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="sourcesJson" type="String">
+            <default>[{"name":"Google Translate","enabled":true,"url":"https://translate.googleapis.com/translate_a/single?client=gtx&amp;sl=auto&amp;tl={{target}}&amp;dt=t&amp;q={{text}}","method":"GET","body":"","contentType":"","headers":"","resultPath":"[0][*][0]"}]</default>
+        </entry>
+    </group>
+</kcfg>
